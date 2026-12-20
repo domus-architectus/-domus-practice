@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://domus-practice-pjt0wgeuh-serglesnikles-3893s-projects.vercel.app/sitemap.xml
